@@ -21,6 +21,10 @@ For example:
 <repository>-<name>
 ```
 
+## Branches
+
+[TODO]
+
 ##  
 
 # Commit messages
