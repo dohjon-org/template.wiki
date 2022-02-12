@@ -1,6 +1,3 @@
-# Standards
-
-
 ## Commit messages
 
 ### [Conventional Commits](https://www.conventionalcommits.org)
