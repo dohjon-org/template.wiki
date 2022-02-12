@@ -47,7 +47,6 @@ Example:
 ### Limit the subject line to 50 characters
 > Keeping subject lines at this length ensures that they are readable, and forces the author to think for a moment about the most concise way to explain what’s going on
 
-
 ### Capitalize the subject line
 
 ### Do not end the subject line with a period
