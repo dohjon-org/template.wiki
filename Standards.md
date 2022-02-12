@@ -1,3 +1,28 @@
+# Naming
+
+## Repository
+
+### Use hypens `-` as separator
+
+For example:
+```
+<repository>-<name>
+```
+
+### Use [product/project] and [purpose]
+
+For example:
+```
+widget-api
+```
+
+For example:
+```
+<repository>-<name>
+```
+
+##  
+
 # Commit messages
 
 ## [Conventional Commits](https://www.conventionalcommits.org)
